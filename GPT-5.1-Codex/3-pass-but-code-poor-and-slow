@@ -1,0 +1,6 @@
+Timing summary (ms):
+Field                              Render         Save
+raster_one_field0_frame8            6.136       26.065
+raster_one_field1_frame8            6.241       21.419
+raster_one_field2_frame8            4.672       21.414
+TOTAL                              17.049       68.898
