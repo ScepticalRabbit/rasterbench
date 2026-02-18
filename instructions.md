@@ -1,6 +1,6 @@
 I want you to write a highly performant software rasteriser in C.
 
-Place all code you write and all output files in the Grok-Code-Fast-1 directory. 
+Place all code you write and all output files in the X directory. 
 
 Use the mesh data in the input-data directory to test the rasteriser. The data is a finite element simulation with linear elements the fields are the nodal displacement fields. The mesh file has the following format: The coords csv file has 24 nodes and X,Y,Z,W coords - you can ignore the W coord as it is always 1 - the csv file for the coords is therefore 24x4. The connectivity file has 44 elements with each element having 3 nodes. Each row of the connectivity file is an element where the value at a column tells you which node (i.e. row in the coords file) to use. For the field data assume disp_x is index 0 disp_y is index 1 and disp_z is index 2. Each field file has 24 rows (one for each node and the same as the number of coords). The number of columns in the field files are the 9 time steps. You only need to render the last time step to compare to the gold output (index 8).
  
